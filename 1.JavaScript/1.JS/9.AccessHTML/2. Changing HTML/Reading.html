@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title> Changing HTML </title>
+</head>
+
+<body>
+<h1> GetElementById Function to Change HTML </h1>   
+<div id="myDiv"> Hello </div>
+<div class="divClass"> Second Line </div>
+<div class="divClass">
+    <p class="pClass"> This is a paragraph. </p>
+</div>
+<div class="divClass"> Last Line </div>
+<script type="text/javascript">
+var theDiv = document.getElementById("myDiv"); // Contains the found elm with the ID of "myDiv."
+theDiv.style.border = "3px solid black"; // Adds border to elm with specified ID.
+theDiv.innerHTML = "This is now changed text."; // Changes the text of the found elm.
+</script>
+</body>
+</html>

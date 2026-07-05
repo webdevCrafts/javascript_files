@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title> Keyboard Events: Keyup </title>
+  <meta charset="utf-8">
+  <script src="/home/tyler-a/WebDev/1.JavaScript/2.jQUERY/~jQueryCode/jquery-3.7.1.min.js" type="text/javascript"></script>
+  <!-- Had to add this second link to jquery file in case local file cannot be located by browser. -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" type="text/javascript"></script>
+</head>
+
+<body>
+<h1> Keyup </h1>
+<hr>
+<form action="#">
+    <textarea rows="10" cols="20" id="message" name="message">
+    </textarea>
+<p> Characters remaining: <span id="remaining"> 50 </span> </p>
+</form>
+</body>
+
+<script type="text/javascript">
+    $(document).ready(function() { 
+       var maxCharacters = 50;
+       $("#message").on("keyup",function() {
+          var currentVal = $(this).val().length;
+          var totalRemaining = maxCharacters - currentVal;
+          $("#remaining").text(totalRemaining);
+
+        //// I added these conditional statements...
+        if($("#remaining").text() <= 0){ // If total remaining characters are less than or equal to 0.
+          $("#remaining").text("Max character limit reached!"); // Replace the text with different text.
+          $("textarea").attr("maxlength",50); // And make the character limit 50 chars.
+        }
+       });  
+    });
+</script>
+
+</html>

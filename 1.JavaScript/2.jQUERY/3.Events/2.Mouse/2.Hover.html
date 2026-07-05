@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title> Mouse Events </title>
+  <meta charset="utf-8">
+  <script src="/home/tyler-a/WebDev/1.JavaScript/2.jQUERY/~jQueryCode/jquery-3.7.1.min.js" type="text/javascript"></script>
+  <!-- Had to add this second link to jquery file in case local file cannot be located by browser. -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" type="text/javascript"></script>
+  <style type="text/css">
+    .box {
+      margin: 50px;
+      padding: 30px;
+      width: 50px;
+      border: 3px solid black;
+    }
+
+    .colorBox {
+      background-color: #abacab;
+    }
+  </style>
+</head>
+
+<body>
+  <h1> Hover </h1>
+  <hr>
+  <br>
+  <br>
+  <br>
+  <span class="box"> Box 1 </span>
+  <span class="box"> Box 2 </span>
+  <span class="box"> Box 3 </span>
+</body>
+
+<script type="text/javascript">
+  $(document).ready(function () {
+    $(".box").hover(
+      // Argument 1: When hovering over
+      function () {
+        $(this).addClass("colorBox"); // Add the existing class "colorBox"
+      },
+      // Argument 2: When hovering out
+      function () {
+        $(this).removeClass("colorBox"); // Remove the existing class "colorBox"
+      }
+    );
+  });
+</script>
+
+</html>

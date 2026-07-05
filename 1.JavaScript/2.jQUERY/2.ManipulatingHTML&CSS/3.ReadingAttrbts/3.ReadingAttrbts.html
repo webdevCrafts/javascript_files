@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title> Reading Attributes </title>
+    <script src="../~jQueryCode/jquery-3.7.1.min.js" type="text/javascript"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" type="text/javascript"></script>
+</head>
+
+<body>
+<h1> Reading Attributes Using Alert </h1>  
+<a id="exlink" class="link" href="https://natashaskitchen.com/"> Natasha's Kitchen </a>
+<script type="text/javascript">
+    $(document).ready(function() {
+      alert($("#exlink").attr("href")); // Alerts the link in the href attribute
+    });
+</script>
+</body>
+</html>

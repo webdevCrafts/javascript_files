@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title> Mouse Events </title>
+      <meta charset="utf-8">
+      <script src="/home/tyler-a/WebDev/1.JavaScript/2.jQUERY/~jQueryCode/jquery-3.7.1.min.js" type="text/javascript"></script>
+      <style>
+.form-field {
+    clear: both;
+    padding: 10px;
+    width: 350px;
+}
+.form-field label {
+    float: left;
+    width: 150px;
+    text-align: right;
+}
+.form-field input {
+    float: right;
+    width: 150px;
+    text-align: left;
+}
+#submit {
+    text-align: center;
+}
+      </style>
+  </head>
+
+  <body>
+    <h1> A Basic Form </h1>
+<hr>
+    <form action="#">
+    <fieldset>
+        <legend> Car Trim and Package Info </legend>
+          <div> Package: 
+            <input id="plain" type="radio" name="trim" value="plain">
+              <label for="plain"> Plain </label>
+            <input id="deluxe" type="radio" name="trim" value="deluxe">
+              <label for="deluxe"> Deluxe </label>
+            <input id="custom" type="radio" name="trim" value="custom">
+              <label for="custom"> Custom </label>
+         </div>
+       <div class="form-field">
+         <div> Extra Options: </div>
+           <input type="checkbox" id="leather" name="option" value="leather">
+             <label for="leather"> Leather </label>
+           <input type="checkbox" id="foglights" name="option" value="foglights">
+             <label for="foglights"> Foglights </label>
+           <input type="checkbox" id="dvd" name="option" value="dvd">
+             <label for="dvd"> DVD Player </label>
+        </div>
+        <div class="form-field">
+            <input type="submit" id="submit" value="submit">
+        </div>
+    </fieldset>
+</form>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+        $("input[name='trim']").click(function(event) { // Upon clicking a radio button.
+            if($(this).val() == "deluxe") { // If radio selected is deluxe.
+                $("input[name='option']").prop("checked",true); // Then check all additional options.
+            } else if ($(this).val() == "plain") { // If radio selected is plain.
+                $("input[name='option']").prop("checked",false); // Then uncheck all additional options.
+            }
+        });
+        $("input[name='option']").click(function(event) { // Upon clicking a checkbox.
+            $("#custom").prop("checked",true) // Check the radiobutton called "custom."
+        });
+    });
+</script>
+
+</body>
+</html>

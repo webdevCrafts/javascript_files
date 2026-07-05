@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title> Adding Props </title>
+</head>
+
+<body>
+<h1> Adding Props </h1>   
+
+<script type="text/javascript">
+var turtle = {"color": "green", "habitat": "ocean"}; // Defines object
+
+turtle.type = "aquatic"; // Property added after object creation.
+
+for (var prop in turtle) { // Loops through each object property, including the added one.
+    alert(turtle[prop]); // Alerts the object properties.
+}
+</script>
+</body>
+</html>

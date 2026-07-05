@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title> Viewing User Agent </title>
+</head>
+
+<body>
+<h1> Navigator Object </h1>   
+<div id="output"></div>
+<script type="text/javascript">
+var outputDiv = document.getElementById("output"); // Contains the found elm with the ID of "myDiv."
+outputDiv.style.border = "3px solid black"; // Adds border to elm with specified ID.
+outputDiv.innerHTML = "This is now changed text."; // Changes the text of the found elm.
+
+var userAgent = navigator.userAgent; // Detects user agent & identifies it
+outputDiv.innerHTML = "You are using " + userAgent; // Returns user identified as HTMl & displays it on webpage.
+</script>
+</body>
+</html>

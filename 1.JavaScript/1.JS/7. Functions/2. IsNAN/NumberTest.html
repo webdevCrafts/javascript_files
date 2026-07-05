@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title> Number Test </title>
+</head>
+
+<body>
+<h1> Number Test </h1>   
+
+<script type="text/javascript">
+function passValues(num1,num2) {
+  if (isNaN(num1)) { // Is num1 a number?
+       alert(num1 + " is not a number"); // If not, alert message.
+} else if (isNaN(num2)) { // Is num2 a number?
+       alert(num2 + " is not a number"); // If not, alert message.
+} else { // Since they are both numbers...
+       var elseSentence = " is a number!"; // To contain a sentence.
+       alert(num1 + num2 + elseSentence); // Alert that they are.
+}
+}
+// UNCOMMENT ONE OF THE LINES BELOW TO SEE THE DIFFERENT RESULTS.
+//passValues(50,30); 
+passValues("fifty","thirty");
+</script>
+</body>
+</html>

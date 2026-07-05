@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title> Reading HTML </title>
+</head>
+
+<body>
+<h1> GetElementById Function to Read HTML </h1>   
+<div id="myDiv"> Hello </div>
+<div class="divClass"> Second Line </div>
+<div class="divClass">
+    <p class="pClass"> This is a paragraph. </p>
+</div>
+<div class="divClass"> Last Line </div>
+<script type="text/javascript">
+var theDiv = document.getElementById("myDiv"); // Contains the found elm with the ID of "myDiv."
+alert("The content is: " + theDiv.innerHTML); // Alerts the found elm & is returned as html content via "inner.HTML".
+</script>
+</body>
+</html>
